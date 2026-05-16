@@ -1,2 +1,2 @@
 # TechnoGashapedan
-# Ahmad Masood
+# Ahmad Masood Omer
